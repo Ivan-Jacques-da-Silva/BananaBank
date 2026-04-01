@@ -1,0 +1,40 @@
+Desafio Front-End — Onda Finance
+Objetivo
+Construir uma aplicação web simulando um app bancário simples, com foco em
+organização, UX e boas práticas.
+Stack obrigatória
+• React + TypeScript
+• Vite
+• Tailwind + CVA
+• shadcn/ui + Radix
+• React Router
+• React Query
+• Zustand
+• React Hook Form + Zod
+• Axios
+• Vitest
+Funcionalidades
+Login (mock)
+• Tela simples
+• Persistência de sessão
+Dashboard
+• Exibir saldo
+• Listar transações (mock)
+Transferência
+• Formulário com validação
+• Atualizar saldo em tela
+
+
+Testes
+• Pelo menos um fluxo testado (livre escolha)
+Segurança (obrigatório no README)
+Explicar como o aplicativo seria protegido contra:
+• Engenharia reversa
+• Vazamento de dados
+(não é necessário implementar)
+Entrega
+• Aplicação publicada – com Link para Acessar
+• Repositório com README contendo:
+o Como rodar o projeto
+o Decisões técnicas adotadas
+o Melhorias futuras

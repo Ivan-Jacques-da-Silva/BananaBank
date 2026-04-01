@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BananaBank — um app bancário frontend-only com tema de banana (amarelo, preto e branco), login mock, saldo, Pix e extrato."
+    />
+    <meta name="theme-color" content="#ffeb00" />
+    <meta property="og:site_name" content="BananaBank" />
+    <meta property="og:title" content="BananaBank — Seu banco com sabor de banana" />
+    <meta
+      property="og:description"
+      content="Acesse seu saldo, faça Pix e acompanhe o extrato em uma experiência moderna, rápida e responsiva."
+    />
+    <meta property="og:type" content="website" />
+    <title>BananaBank — Seu banco com sabor de banana</title>
+    <script type="module">
+      if (import.meta.hot?.on) {
+        import.meta.hot.on('vite:error', (error) => {
+          if (error.err) {
+            console.error(
+              [error.err.message, error.err.frame].filter(Boolean).join('\n'),
+            )
+          }
+        })
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
